@@ -1,0 +1,15 @@
+# temporary directories
+.vs
+x64
+x86
+*.user
+ApplesGame
+ApplesGameReference
+BallsManager
+FlowChart
+GuessingGame
+HelloWorld
+PolishCalc
+SimpleSnakeGame
+SnakeGame
+TemperatureConversioin
